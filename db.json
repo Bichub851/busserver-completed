@@ -1,0 +1,114 @@
+{
+  "all-details": [
+    {
+      "id": "ccb8",
+      "name": "Bichu ",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "6789234593",
+      "email": "bichub851@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "ernakulam",
+      "startTime": "04:20",
+      "endTime": "08:20"
+    },
+    {
+      "id": "8d97",
+      "name": "najath",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "6789234593",
+      "email": "bichub851@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "ernakulam",
+      "startTime": "04:20",
+      "endTime": "08:20"
+    },
+    {
+      "id": "a418",
+      "name": "najath",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "2345678900",
+      "email": "bichub851@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "banglore",
+      "startTime": "02:30",
+      "endTime": "07:30"
+    },
+    {
+      "id": "0779",
+      "name": "najath",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "2345678900",
+      "email": "bichub851@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "banglore",
+      "startTime": "02:30",
+      "endTime": "07:30"
+    },
+    {
+      "id": "4ed1",
+      "name": "Bichu ",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "6789234593",
+      "email": "bichub851@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "ernakulam",
+      "startTime": "04:48",
+      "endTime": "08:30"
+    },
+    {
+      "id": "3d5e",
+      "name": "adhi",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "6789234593",
+      "email": "bichub851@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "ernakulam",
+      "startTime": "04:48",
+      "endTime": "08:30"
+    },
+    {
+      "id": "0e2c",
+      "name": "murahara",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "6789234593",
+      "email": "murahara@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "ernakulam",
+      "startTime": "03:50",
+      "endTime": "08:50"
+    },
+    {
+      "id": "7753",
+      "name": "murahara",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "6789234593",
+      "email": "murahara@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "ernakulam",
+      "startTime": "03:50",
+      "endTime": "09:50"
+    },
+    {
+      "id": "570b",
+      "name": "oneness",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "9087634253",
+      "email": "oneness@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "banglore",
+      "startTime": "05:00",
+      "endTime": "07:00"
+    },
+    {
+      "id": "906b",
+      "name": "oneness",
+      "busNumber": "KL-02-AP-4541",
+      "phone": "9087634244",
+      "email": "oneness@gmail.com",
+      "locationfrom": "kollam",
+      "locationto": "banglore",
+      "startTime": "05:00",
+      "endTime": "07:00"
+    }
+  ]
+}
